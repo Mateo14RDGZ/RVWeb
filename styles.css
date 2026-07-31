@@ -2,3 +2,16 @@
 @media(max-width:900px){.container{width:min(100% - 32px,var(--max))}.nav-links{display:none;position:absolute;top:80px;left:0;right:0;margin:0;padding:26px;background:#17191df5;flex-direction:column}.nav-links.open{display:flex}.nav-cta{display:none}.menu-toggle{display:flex;margin-left:auto;flex-direction:column;gap:7px}.menu-toggle span{display:block;width:26px;height:1px;background:#fff}.hero{min-height:720px}.hero-stats div{flex-direction:column}.vehicle-grid{grid-template-columns:1fr 1fr}.trust-grid{grid-template-columns:1fr;gap:55px}.trust-visual{height:480px}.finance-inner{grid-template-columns:1fr;gap:35px}.contact-grid{grid-template-columns:1fr;gap:45px}}
 @media(max-width:620px){.hero{height:820px;max-height:none;align-items:flex-start;padding-top:165px}.hero-media{background-position:63% center}.hero-shade{background:linear-gradient(90deg,rgba(10,12,15,.88),rgba(10,12,15,.28)),linear-gradient(0deg,#08090be8,transparent)}.hero h1{font-size:49px}.hero-copy{font-size:16px}.hero-actions{align-items:flex-start;flex-direction:column;gap:12px}.hero-stats{grid-template-columns:1fr;gap:0}.hero-stats div{display:none}.hero-stats div:first-child{display:flex;border:0;flex-direction:row}.section{padding:78px 0}.section-head{align-items:start;flex-direction:column;gap:24px}.vehicle-grid{grid-template-columns:1fr}.vehicle-image{height:240px;background-size:920px}.trust-visual{height:390px}.experience-card{left:-8px;width:220px}.contact-form{grid-template-columns:1fr;padding:28px 22px}.field{grid-column:1/-1}.footer-top{align-items:flex-start;gap:25px;flex-direction:column}.footer-bottom{gap:10px;flex-direction:column}.catalog-cta{flex-direction:column;align-items:center}.filters{overflow:auto}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* Catálogo conectado al stock real: el sistema no almacena fotografías. */
+.vehicle-image.stock-auto,.vehicle-image.stock-pickup{height:220px;overflow:hidden;background:linear-gradient(145deg,#22262d,#4a515b);background-image:none}
+.vehicle-image.stock-pickup{background:linear-gradient(145deg,#303944,#687480)}
+.vehicle-image.stock-auto::before,.vehicle-image.stock-pickup::before{content:"";position:absolute;width:280px;height:120px;border:1px solid #ffffff18;border-radius:50%;right:-30px;bottom:-60px;box-shadow:0 0 0 35px #ffffff08,0 0 0 70px #ffffff05}
+.vehicle-placeholder{position:absolute;inset:0;display:grid;place-content:center;text-align:center;color:#fff}
+.vehicle-placeholder span{font:800 64px/1 Manrope,sans-serif;letter-spacing:-.08em;color:#ffffff20}
+.vehicle-placeholder small{text-transform:uppercase;letter-spacing:.2em;font-size:8px;color:#ffffff86;margin-top:8px}
+.vehicle-image.stock-auto .tag,.vehicle-image.stock-pickup .tag,.vehicle-image.stock-auto .heart,.vehicle-image.stock-pickup .heart{z-index:2}
+.vehicle-title{min-height:70px}
+.vehicle-title small{display:block;color:#777c82;margin-top:5px}
+.vehicle-price{font:700 19px Manrope,sans-serif;margin:13px 0 16px}
+.vehicle-price+.vehicle-details{margin:0 0 20px;font-size:11px}
