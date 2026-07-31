@@ -15,3 +15,8 @@
 .vehicle-title small{display:block;color:#777c82;margin-top:5px}
 .vehicle-price{font:700 19px Manrope,sans-serif;margin:13px 0 16px}
 .vehicle-price+.vehicle-details{margin:0 0 20px;font-size:11px}
+
+@font-face{font-family:"Mazius Display";src:url("https://db.onlinewebfonts.com/t/7e5d4b5e37c0623759cbed868eb8c2ba.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+.developer-credit{display:inline-flex;align-items:baseline;gap:5px}
+.mr14{font-family:"Mazius Display",serif;font-size:17px;color:#fff;letter-spacing:.04em;transition:color .2s}
+.mr14:hover{color:var(--blue)}
